@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-11-30T13:51:10.450Z",
+ "generatedAt": "2026-12-01T21:17:03.628Z",
  "plugins": [
   {
    "id": "ultisync",
    "name": "UltiSync",
    "repo": "msachet5/obsidian-ultisync",
-   "total": 292,
-   "date": "2026-11-30"
+   "total": 293,
+   "date": "2026-12-01"
   }
  ]
 }

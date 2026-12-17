@@ -1,6 +1,6 @@
 {
  "repo": "msachet5/obsidian-ultisync",
- "fetchedAt": "2026-12-16T14:29:56.841Z",
+ "fetchedAt": "2026-12-17T09:57:39.199Z",
  "stars": 11,
  "forks": 2,
  "watchers": 0,
@@ -33,21 +33,21 @@
    "publishedAt": "2026-09-10T13:31:10Z",
    "prerelease": true,
    "mainJsDownloads": 1,
-   "assetDownloads": 199
+   "assetDownloads": 205
   },
   {
    "tag": "1.0.4-beta.2",
    "publishedAt": "2026-09-10T14:16:02Z",
    "prerelease": true,
    "mainJsDownloads": 3,
-   "assetDownloads": 205
+   "assetDownloads": 211
   },
   {
    "tag": "1.0.4-beta.3",
    "publishedAt": "2026-09-10T15:04:39Z",
    "prerelease": true,
    "mainJsDownloads": 1,
-   "assetDownloads": 200
+   "assetDownloads": 206
   },
   {
    "tag": "1.0.4",
@@ -61,21 +61,21 @@
    "publishedAt": "2026-09-17T02:58:45Z",
    "prerelease": true,
    "mainJsDownloads": 1,
-   "assetDownloads": 196
+   "assetDownloads": 202
   },
   {
    "tag": "1.0.5-beta.2",
    "publishedAt": "2026-09-22T00:32:50Z",
    "prerelease": true,
    "mainJsDownloads": 1,
-   "assetDownloads": 197
+   "assetDownloads": 203
   },
   {
    "tag": "1.0.5-beta.3",
    "publishedAt": "2026-09-22T00:43:10Z",
    "prerelease": true,
    "mainJsDownloads": 1,
-   "assetDownloads": 197
+   "assetDownloads": 203
   },
   {
    "tag": "1.0.5",
